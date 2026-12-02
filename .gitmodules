@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "ckbplotr"]
 	path = ckbplotr
-	url = https://github.com/neilstats/ckbplotr
+	url = https://github.com/ckbiobank/ckbplotr
